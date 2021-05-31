@@ -1,1 +1,1 @@
-[링크](https://github.com/2subin/timer-log.wiki.git "사용방법")
+[링크](https://github.com/2subin/timer-log.wiki.git "사용방법").
