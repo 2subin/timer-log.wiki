@@ -11,3 +11,5 @@ pip install playsound
 ```
 
 # 사용방법
+1. 
+2. 
