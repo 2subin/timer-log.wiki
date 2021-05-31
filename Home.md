@@ -1,6 +1,8 @@
 # 기능
+# 실행
+* 
 ```
 pip install playsound
 ```
-# 실행
+
 # 사용방법
