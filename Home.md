@@ -10,7 +10,6 @@
 ```
 pip install playsound
 ```
-* alarm.mp3가 timer log.py와 함께 파일 안에 있어야 알람이 정상적으로 울린다.
 
 # 사용방법
 1. 마우스 스크롤을 이용하여 시간, 분, 초를 올리고 내린다.
@@ -18,3 +17,5 @@ pip install playsound
 3. pause 버튼을 눌러 시간을 추가할 수 있다.
 4. 시간이 끝나면 알람이 울린다.(동시에 울리기 가능)
 5. 시간이 끝나면 alarmLog.txt 파일에 타이머 시작한 시간, 분, 초와 타이머가 끝난 시간이 기록된다.
+
+## [참고한 오픈소스](https://github.com/chriscz/timer)
