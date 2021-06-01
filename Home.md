@@ -18,4 +18,4 @@ pip install playsound
 4. 시간이 끝나면 알람이 울린다.(동시에 울리기 가능)
 5. 시간이 끝나면 alarmLog.txt 파일에 타이머 시작한 시간, 분, 초와 타이머가 끝난 시간이 기록된다.
 
-[참고한 오픈소스](https://github.com/chriscz/timer)
+[사용한 오픈소스](https://github.com/chriscz/timer)
